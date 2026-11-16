@@ -26,3 +26,9 @@ paper/*.log
 paper/*.out
 paper/*.pdf
 paper/arxiv_upload.zip
+
+# Follow-up work: private notes, local Claude instructions, local data
+private/
+CLAUDE.local.md
+followup/data/
+data/train_full/

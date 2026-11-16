@@ -1,0 +1,55 @@
+{
+ "seed": 44,
+ "train_docs": 53241,
+ "docs_old": 26649,
+ "docs_new": 26592,
+ "train_tokens": 44754539,
+ "steps": 1365,
+ "minutes": 30.3,
+ "curve": [
+  {
+   "step": 200,
+   "minutes": 4.1,
+   "valid_bits_per_word_old": 16.922,
+   "valid_bits_per_word_new": 16.9035
+  },
+  {
+   "step": 400,
+   "minutes": 8.6,
+   "valid_bits_per_word_old": 15.0635,
+   "valid_bits_per_word_new": 15.0697
+  },
+  {
+   "step": 600,
+   "minutes": 13.1,
+   "valid_bits_per_word_old": 13.901,
+   "valid_bits_per_word_new": 13.9263
+  },
+  {
+   "step": 800,
+   "minutes": 17.6,
+   "valid_bits_per_word_old": 13.1077,
+   "valid_bits_per_word_new": 13.1256
+  },
+  {
+   "step": 1000,
+   "minutes": 22.1,
+   "valid_bits_per_word_old": 12.6268,
+   "valid_bits_per_word_new": 12.644
+  },
+  {
+   "step": 1200,
+   "minutes": 26.5,
+   "valid_bits_per_word_old": 12.3996,
+   "valid_bits_per_word_new": 12.417
+  },
+  {
+   "step": 1365,
+   "minutes": 30.3,
+   "valid_bits_per_word_old": 12.367,
+   "valid_bits_per_word_new": 12.3834
+  }
+ ],
+ "final_bits_per_word_old": 12.367,
+ "final_bits_per_word_new": 12.3834
+}

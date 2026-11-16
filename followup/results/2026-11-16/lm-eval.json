@@ -1,0 +1,194 @@
+{
+ "separate_old|42|old": {
+  "bits_per_word": 12.043080181648545,
+  "bits_per_word_with_eot": 12.053621032587419,
+  "bits_per_char": 1.486811386587591,
+  "bits_per_byte": 1.44775942220267,
+  "changed_words": 10.89705828412141,
+  "unchanged_words": 12.44915127567393
+ },
+ "separate_old|43|old": {
+  "bits_per_word": 12.298822252317823,
+  "bits_per_word_with_eot": 12.309529052455565,
+  "bits_per_char": 1.5183775820760987,
+  "bits_per_byte": 1.4784965132377783,
+  "changed_words": 11.130826099201867,
+  "unchanged_words": 12.712679506473831
+ },
+ "separate_old|44|old": {
+  "bits_per_word": 11.966831926438388,
+  "bits_per_word_with_eot": 11.977239257420177,
+  "bits_per_char": 1.4773897121596826,
+  "bits_per_byte": 1.4385852135243007,
+  "changed_words": 10.829710659915703,
+  "unchanged_words": 12.36974925090903
+ },
+ "separate_new|42|new": {
+  "bits_per_word": 11.961569112560879,
+  "bits_per_word_with_eot": 11.972117699507436,
+  "bits_per_char": 1.535275985707026,
+  "bits_per_byte": 1.4559982031341097,
+  "changed_words": 10.838345899189774,
+  "unchanged_words": 12.359553787504819
+ },
+ "separate_new|43|new": {
+  "bits_per_word": 12.032899385077751,
+  "bits_per_word_with_eot": 12.04339001542817,
+  "bits_per_char": 1.5444157785010215,
+  "bits_per_byte": 1.4646660400630822,
+  "changed_words": 10.896898987437918,
+  "unchanged_words": 12.435411320024294
+ },
+ "separate_new|44|new": {
+  "bits_per_word": 12.001839448118124,
+  "bits_per_word_with_eot": 12.012287896483391,
+  "bits_per_char": 1.540427316516348,
+  "bits_per_byte": 1.4608835322032467,
+  "changed_words": 10.87222152171397,
+  "unchanged_words": 12.402089921843217
+ },
+ "shared_old|42|old": {
+  "bits_per_word": 11.861823032043105,
+  "bits_per_word_with_eot": 11.872253015879217,
+  "bits_per_char": 1.4644488227295933,
+  "bits_per_byte": 1.4259842240692129,
+  "changed_words": 10.799380536281303,
+  "unchanged_words": 12.238249938997457
+ },
+ "shared_old|42|new": {
+  "bits_per_word": 18.571295660629737,
+  "bits_per_word_with_eot": 18.582403675582682,
+  "bits_per_char": 2.3828362363929685,
+  "bits_per_byte": 2.2597925785657846,
+  "changed_words": 33.40646452915,
+  "unchanged_words": 13.31515509007417
+ },
+ "shared_old|43|old": {
+  "bits_per_word": 11.84737579589563,
+  "bits_per_word_with_eot": 11.857755195023133,
+  "bits_per_char": 1.4626605086954807,
+  "bits_per_byte": 1.4242428811415895,
+  "changed_words": 10.782989935838135,
+  "unchanged_words": 12.224491243278129
+ },
+ "shared_old|43|new": {
+  "bits_per_word": 18.667353638900806,
+  "bits_per_word_with_eot": 18.677680404078846,
+  "bits_per_char": 2.3950536462129883,
+  "bits_per_byte": 2.271379112134021,
+  "changed_words": 33.56028800724227,
+  "unchanged_words": 13.390746595069496
+ },
+ "shared_old|44|old": {
+  "bits_per_word": 12.149238322045948,
+  "bits_per_word_with_eot": 12.15969283848222,
+  "bits_per_char": 1.4999046801185458,
+  "bits_per_byte": 1.4605088127764205,
+  "changed_words": 11.053162073883247,
+  "unchanged_words": 12.537581779247533
+ },
+ "shared_old|44|new": {
+  "bits_per_word": 18.990955972263222,
+  "bits_per_word_with_eot": 19.00105003072163,
+  "bits_per_char": 2.4365195877330175,
+  "bits_per_byte": 2.310703856939837,
+  "changed_words": 34.07326182772557,
+  "unchanged_words": 13.647254096874272
+ },
+ "shared_new|42|old": {
+  "bits_per_word": 16.654598120880472,
+  "bits_per_word_with_eot": 16.666156192088295,
+  "bits_per_char": 2.055779369112759,
+  "bits_per_byte": 2.001783130295874,
+  "changed_words": 25.420732417557467,
+  "unchanged_words": 13.548727607974689
+ },
+ "shared_new|42|new": {
+  "bits_per_word": 12.031994615009648,
+  "bits_per_word_with_eot": 12.042470750355314,
+  "bits_per_char": 1.544215494433299,
+  "bits_per_byte": 1.4644760981598444,
+  "changed_words": 10.96499689102695,
+  "unchanged_words": 12.410034802851156
+ },
+ "shared_new|43|old": {
+  "bits_per_word": 16.79071563659546,
+  "bits_per_word_with_eot": 16.802571113438216,
+  "bits_per_char": 2.0726062233506566,
+  "bits_per_byte": 2.0181680174367105,
+  "changed_words": 25.507482172531354,
+  "unchanged_words": 13.702336285379054
+ },
+ "shared_new|43|new": {
+  "bits_per_word": 12.243241201684949,
+  "bits_per_word_with_eot": 12.253728821170935,
+  "bits_per_char": 1.5713052829858636,
+  "bits_per_byte": 1.4901670383054708,
+  "changed_words": 11.152993846485343,
+  "unchanged_words": 12.629518796931302
+ },
+ "shared_new|44|old": {
+  "bits_per_word": 16.596735105368513,
+  "bits_per_word_with_eot": 16.60913586712695,
+  "bits_per_char": 2.0487458812272146,
+  "bits_per_byte": 1.9949343810536346,
+  "changed_words": 25.314187099026423,
+  "unchanged_words": 13.508112894203284
+ },
+ "shared_new|44|new": {
+  "bits_per_word": 11.948410820726147,
+  "bits_per_word_with_eot": 11.958869922447011,
+  "bits_per_char": 1.5334952945275078,
+  "bits_per_byte": 1.4543094623592574,
+  "changed_words": 10.887971741334189,
+  "unchanged_words": 12.324127262998816
+ },
+ "mixed|42|old": {
+  "bits_per_word": 12.349419078373172,
+  "bits_per_word_with_eot": 12.359863083748165,
+  "bits_per_char": 1.524595788001197,
+  "bits_per_byte": 1.4845513943736561,
+  "changed_words": 11.435816745045038,
+  "unchanged_words": 12.673111421152061
+ },
+ "mixed|42|new": {
+  "bits_per_word": 12.369489097201697,
+  "bits_per_word_with_eot": 12.379960497924753,
+  "bits_per_char": 1.5874920701637183,
+  "bits_per_byte": 1.5055179805887355,
+  "changed_words": 11.467025259806906,
+  "unchanged_words": 12.689234482726462
+ },
+ "mixed|43|old": {
+  "bits_per_word": 12.355300203859212,
+  "bits_per_word_with_eot": 12.365974035953343,
+  "bits_per_char": 1.5253495772567547,
+  "bits_per_byte": 1.4852853849167291,
+  "changed_words": 11.449759931788096,
+  "unchanged_words": 12.676136131542926
+ },
+ "mixed|43|new": {
+  "bits_per_word": 12.372597317403615,
+  "bits_per_word_with_eot": 12.383382327226313,
+  "bits_per_char": 1.5879308540259602,
+  "bits_per_byte": 1.5059341067581904,
+  "changed_words": 11.473170217611536,
+  "unchanged_words": 12.69126677855858
+ },
+ "mixed|44|old": {
+  "bits_per_word": 12.355294663264846,
+  "bits_per_word_with_eot": 12.365974174408874,
+  "bits_per_char": 1.525349594335319,
+  "bits_per_byte": 1.4852854015467152,
+  "changed_words": 11.4379208084181,
+  "unchanged_words": 12.680323268651293
+ },
+ "mixed|44|new": {
+  "bits_per_word": 12.372282778829243,
+  "bits_per_word_with_eot": 12.383061745001582,
+  "bits_per_char": 1.5878897455151793,
+  "bits_per_byte": 1.5058951209873013,
+  "changed_words": 11.464693294739218,
+  "unchanged_words": 12.693844194881462
+ }
+}
