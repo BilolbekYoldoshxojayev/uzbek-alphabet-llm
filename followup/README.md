@@ -42,6 +42,9 @@ Uses the repo's `.venv` (see `requirements.lock.txt`; UzMorphAnalyser added for 
 | `train_mixed.py --seed N` | Trains the 98M model on half old, half new documents (transition period) | `results/2026-11-16/mixed/` |
 | `mechanism.py` | Per-question regression on the first paper's Belebele outputs: do changed words with different cuts hurt more than changed words with the same cuts? | `results/2026-11-16/mechanism.md` |
 | `kazakh_first_look.py` | Kazakh FLORES in Cyrillic vs the 2021 Latin alphabet: token counts | `results/2026-11-16/kazakh-first-look.md` |
+| `segment_unimorph.py` | Every morpheme border of the UniMorph forms, from the tags (paradigm prefixes); builds a 200-word hand-check sheet | `results/2026-11-20/unimorph-segments.tsv`, `segmenter.md`, `handcheck-sample.csv` |
+| `morph_alignment_full.py` | Alignment with every morpheme border as gold (precision, recall, F1, exact), old vs new | `results/2026-11-20/morph-alignment-full.md` |
+| `handcheck_alignment.py` | Alignment on the reviewed 200-word hand check (`handcheck-answers.csv`, `handcheck-guide.md`): inflectional vs all borders | `results/2026-11-20/handcheck-alignment.md` |
 | `make_report.py FILE.md` | Turns a results summary into a PDF | next to the input |
 
 Run from the repo root: `.venv/Scripts/python.exe -X utf8 followup/scripts/<name>.py`.
