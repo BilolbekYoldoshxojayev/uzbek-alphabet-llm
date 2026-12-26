@@ -1,0 +1,78 @@
+1066 documents, 498,990 words, 26.2% changed by the reform
+separate_old 42 old {'bits_per_word': 12.0431, 'bits_per_word_with_eot': 12.0536, 'bits_per_char': 1.4868, 'bits_per_byte': 1.4478, 'changed_words': 10.8971, 'unchanged_words': 12.4492}
+separate_old 43 old {'bits_per_word': 12.2988, 'bits_per_word_with_eot': 12.3095, 'bits_per_char': 1.5184, 'bits_per_byte': 1.4785, 'changed_words': 11.1308, 'unchanged_words': 12.7127}
+separate_old 44 old {'bits_per_word': 11.9668, 'bits_per_word_with_eot': 11.9772, 'bits_per_char': 1.4774, 'bits_per_byte': 1.4386, 'changed_words': 10.8297, 'unchanged_words': 12.3697}
+separate_new 42 new {'bits_per_word': 11.9616, 'bits_per_word_with_eot': 11.9721, 'bits_per_char': 1.5353, 'bits_per_byte': 1.456, 'changed_words': 10.8383, 'unchanged_words': 12.3596}
+separate_new 43 new {'bits_per_word': 12.0329, 'bits_per_word_with_eot': 12.0434, 'bits_per_char': 1.5444, 'bits_per_byte': 1.4647, 'changed_words': 10.8969, 'unchanged_words': 12.4354}
+separate_new 44 new {'bits_per_word': 12.0018, 'bits_per_word_with_eot': 12.0123, 'bits_per_char': 1.5404, 'bits_per_byte': 1.4609, 'changed_words': 10.8722, 'unchanged_words': 12.4021}
+shared_old 42 old {'bits_per_word': 11.8618, 'bits_per_word_with_eot': 11.8723, 'bits_per_char': 1.4644, 'bits_per_byte': 1.426, 'changed_words': 10.7994, 'unchanged_words': 12.2382}
+shared_old 42 new {'bits_per_word': 18.5713, 'bits_per_word_with_eot': 18.5824, 'bits_per_char': 2.3828, 'bits_per_byte': 2.2598, 'changed_words': 33.4065, 'unchanged_words': 13.3152}
+shared_old 43 old {'bits_per_word': 11.8474, 'bits_per_word_with_eot': 11.8578, 'bits_per_char': 1.4627, 'bits_per_byte': 1.4242, 'changed_words': 10.783, 'unchanged_words': 12.2245}
+shared_old 43 new {'bits_per_word': 18.6674, 'bits_per_word_with_eot': 18.6777, 'bits_per_char': 2.3951, 'bits_per_byte': 2.2714, 'changed_words': 33.5603, 'unchanged_words': 13.3907}
+shared_old 44 old {'bits_per_word': 12.1492, 'bits_per_word_with_eot': 12.1597, 'bits_per_char': 1.4999, 'bits_per_byte': 1.4605, 'changed_words': 11.0532, 'unchanged_words': 12.5376}
+shared_old 44 new {'bits_per_word': 18.991, 'bits_per_word_with_eot': 19.0011, 'bits_per_char': 2.4365, 'bits_per_byte': 2.3107, 'changed_words': 34.0733, 'unchanged_words': 13.6473}
+shared_new 42 old {'bits_per_word': 16.6546, 'bits_per_word_with_eot': 16.6662, 'bits_per_char': 2.0558, 'bits_per_byte': 2.0018, 'changed_words': 25.4207, 'unchanged_words': 13.5487}
+shared_new 42 new {'bits_per_word': 12.032, 'bits_per_word_with_eot': 12.0425, 'bits_per_char': 1.5442, 'bits_per_byte': 1.4645, 'changed_words': 10.965, 'unchanged_words': 12.41}
+shared_new 43 old {'bits_per_word': 16.7907, 'bits_per_word_with_eot': 16.8026, 'bits_per_char': 2.0726, 'bits_per_byte': 2.0182, 'changed_words': 25.5075, 'unchanged_words': 13.7023}
+shared_new 43 new {'bits_per_word': 12.2432, 'bits_per_word_with_eot': 12.2537, 'bits_per_char': 1.5713, 'bits_per_byte': 1.4902, 'changed_words': 11.153, 'unchanged_words': 12.6295}
+shared_new 44 old {'bits_per_word': 16.5967, 'bits_per_word_with_eot': 16.6091, 'bits_per_char': 2.0487, 'bits_per_byte': 1.9949, 'changed_words': 25.3142, 'unchanged_words': 13.5081}
+shared_new 44 new {'bits_per_word': 11.9484, 'bits_per_word_with_eot': 11.9589, 'bits_per_char': 1.5335, 'bits_per_byte': 1.4543, 'changed_words': 10.888, 'unchanged_words': 12.3241}
+mixed 42 old {'bits_per_word': 12.3494, 'bits_per_word_with_eot': 12.3599, 'bits_per_char': 1.5246, 'bits_per_byte': 1.4846, 'changed_words': 11.4358, 'unchanged_words': 12.6731}
+mixed 42 new {'bits_per_word': 12.3695, 'bits_per_word_with_eot': 12.38, 'bits_per_char': 1.5875, 'bits_per_byte': 1.5055, 'changed_words': 11.467, 'unchanged_words': 12.6892}
+mixed 43 old {'bits_per_word': 12.3553, 'bits_per_word_with_eot': 12.366, 'bits_per_char': 1.5253, 'bits_per_byte': 1.4853, 'changed_words': 11.4498, 'unchanged_words': 12.6761}
+mixed 43 new {'bits_per_word': 12.3726, 'bits_per_word_with_eot': 12.3834, 'bits_per_char': 1.5879, 'bits_per_byte': 1.5059, 'changed_words': 11.4732, 'unchanged_words': 12.6913}
+mixed 44 old {'bits_per_word': 12.3553, 'bits_per_word_with_eot': 12.366, 'bits_per_char': 1.5253, 'bits_per_byte': 1.4853, 'changed_words': 11.4379, 'unchanged_words': 12.6803}
+mixed 44 new {'bits_per_word': 12.3723, 'bits_per_word_with_eot': 12.3831, 'bits_per_char': 1.5879, 'bits_per_byte': 1.5059, 'changed_words': 11.4647, 'unchanged_words': 12.6938}
+# Per-word surprisal of the from-scratch models, old vs new spelling
+
+Models: the first paper's 98M-parameter GPT-2 models (3 seeds each, 200M characters, one epoch), plus models trained on a
+half-old, half-new mix of the same documents. Validation text: 1066 documents, 498,990 words;
+the reform changes 26.2% of the words. Values are means over seeds, with the lowest and highest seed in brackets.
+Lower is better.
+
+## 1. Bits per word, character and byte
+
+A word is the same unit in both spellings. Characters and bytes are not: the new text has -3.81% characters and -1.24% UTF-8 bytes.
+
+| model trained on | tested on | bits per word | bits per character | bits per byte |
+|:--|:--|--:|--:|--:|
+| old, own vocabulary | old | 12.113 (11.977–12.310) | 1.494 (1.477–1.518) | 1.455 (1.439–1.478) |
+| new, own vocabulary | new | 12.009 (11.972–12.043) | 1.540 (1.535–1.544) | 1.461 (1.456–1.465) |
+| old, shared vocabulary | old | 11.963 (11.858–12.160) | 1.476 (1.463–1.500) | 1.437 (1.424–1.461) |
+| new, shared vocabulary | new | 12.085 (11.959–12.254) | 1.550 (1.533–1.571) | 1.470 (1.454–1.490) |
+
+## 2. Words the reform changes vs words it leaves alone
+
+Bits per word, each model on its own spelling. "new − old" is the paired difference on the same words, with a 95% interval
+from resampling documents (seeds averaged first), then the three per-seed differences.
+
+| vocabulary | words | old model | new model | new − old [95%] | per seed |
+|:--|:--|--:|--:|:--|:--|
+| own per spelling | changed by the reform | 10.953 (10.830–11.131) | 10.869 (10.838–10.897) | -0.083 [-0.092, -0.075] | -0.059, -0.234, +0.042 |
+| own per spelling | unchanged | 12.511 (12.370–12.713) | 12.399 (12.360–12.435) | -0.112 [-0.120, -0.104] | -0.090, -0.277, +0.032 |
+| shared | changed by the reform | 10.879 (10.783–11.053) | 11.002 (10.888–11.153) | +0.123 [+0.114, +0.133] | +0.165, +0.370, -0.166 |
+| shared | unchanged | 12.333 (12.224–12.538) | 12.455 (12.324–12.630) | +0.120 [+0.112, +0.128] | +0.171, +0.404, -0.214 |
+
+## 3. Trained on one spelling, tested on the other (shared vocabulary)
+
+| model trained on | tested on | bits per word, all | changed words | unchanged words |
+|:--|:--|--:|--:|--:|
+| old | old | 11.953 (11.847–12.149) | 10.879 (10.783–11.053) | 12.333 (12.224–12.538) |
+| old | new | 18.743 (18.571–18.991) | 33.680 (33.406–34.073) | 13.451 (13.315–13.647) |
+| new | new | 12.075 (11.948–12.243) | 11.002 (10.888–11.153) | 12.455 (12.324–12.630) |
+| new | old | 16.681 (16.597–16.791) | 25.414 (25.314–25.507) | 13.586 (13.508–13.702) |
+| half old, half new | old | 12.353 (12.349–12.355) | 11.441 (11.436–11.450) | 12.677 (12.673–12.680) |
+| half old, half new | new | 12.371 (12.369–12.373) | 11.468 (11.465–11.473) | 12.691 (12.689–12.694) |
+
+## 4. Cost of training on mixed spelling (seeds [42, 43, 44])
+
+Paired difference in bits per word, mixed model minus the model trained on that spelling only.
+
+| tested on | words | mixed − single-spelling [95%] | per seed |
+|:--|:--|:--|:--|
+| old | all | +0.401 [+0.392, +0.408] | +0.488, +0.508, +0.206 |
+| old | changed by the reform | +0.563 [+0.551, +0.576] | +0.636, +0.667, +0.385 |
+| old | unchanged | +0.343 [+0.333, +0.353] | +0.435, +0.452, +0.143 |
+| new | all | +0.297 [+0.291, +0.303] | +0.337, +0.129, +0.424 |
+| new | changed by the reform | +0.466 [+0.455, +0.478] | +0.502, +0.320, +0.577 |
+| new | unchanged | +0.237 [+0.230, +0.243] | +0.279, +0.062, +0.370 |

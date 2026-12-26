@@ -1,0 +1,30 @@
+mixed s42: 53241 docs (26649 old, 26592 new), 44,754,539 tokens, 87,411 sequences
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+mixed s42: {'step': 200, 'minutes': 5.6, 'valid_bits_per_word_old': 16.9057, 'valid_bits_per_word_new': 16.9223}
+mixed s42: {'step': 400, 'minutes': 14.0, 'valid_bits_per_word_old': 15.0537, 'valid_bits_per_word_new': 15.0675}
+mixed s42: {'step': 600, 'minutes': 25.6, 'valid_bits_per_word_old': 13.8821, 'valid_bits_per_word_new': 13.8956}
+mixed s42: {'step': 800, 'minutes': 30.6, 'valid_bits_per_word_old': 13.1024, 'valid_bits_per_word_new': 13.1252}
+mixed s42: {'step': 1000, 'minutes': 35.6, 'valid_bits_per_word_old': 12.6187, 'valid_bits_per_word_new': 12.6387}
+mixed s42: {'step': 1200, 'minutes': 41.2, 'valid_bits_per_word_old': 12.3979, 'valid_bits_per_word_new': 12.417}
+mixed s42: {'step': 1365, 'minutes': 46.0, 'valid_bits_per_word_old': 12.3609, 'valid_bits_per_word_new': 12.3803}
+mixed s42: DONE
+mixed s43: 53241 docs (26649 old, 26592 new), 44,754,539 tokens, 87,411 sequences
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+mixed s43: {'step': 200, 'minutes': 4.6, 'valid_bits_per_word_old': 16.8643, 'valid_bits_per_word_new': 16.9028}
+mixed s43: {'step': 400, 'minutes': 10.1, 'valid_bits_per_word_old': 15.0295, 'valid_bits_per_word_new': 15.0327}
+mixed s43: {'step': 600, 'minutes': 14.7, 'valid_bits_per_word_old': 13.8815, 'valid_bits_per_word_new': 13.9054}
+mixed s43: {'step': 800, 'minutes': 19.2, 'valid_bits_per_word_old': 13.105, 'valid_bits_per_word_new': 13.1181}
+mixed s43: {'step': 1000, 'minutes': 23.6, 'valid_bits_per_word_old': 12.6276, 'valid_bits_per_word_new': 12.6384}
+mixed s43: {'step': 1200, 'minutes': 28.1, 'valid_bits_per_word_old': 12.4027, 'valid_bits_per_word_new': 12.4194}
+mixed s43: {'step': 1365, 'minutes': 31.9, 'valid_bits_per_word_old': 12.367, 'valid_bits_per_word_new': 12.3837}
+mixed s43: DONE
+mixed s44: 53241 docs (26649 old, 26592 new), 44,754,539 tokens, 87,411 sequences
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+mixed s44: {'step': 200, 'minutes': 4.1, 'valid_bits_per_word_old': 16.922, 'valid_bits_per_word_new': 16.9035}
+mixed s44: {'step': 400, 'minutes': 8.6, 'valid_bits_per_word_old': 15.0635, 'valid_bits_per_word_new': 15.0697}
+mixed s44: {'step': 600, 'minutes': 13.1, 'valid_bits_per_word_old': 13.901, 'valid_bits_per_word_new': 13.9263}
+mixed s44: {'step': 800, 'minutes': 17.6, 'valid_bits_per_word_old': 13.1077, 'valid_bits_per_word_new': 13.1256}
+mixed s44: {'step': 1000, 'minutes': 22.1, 'valid_bits_per_word_old': 12.6268, 'valid_bits_per_word_new': 12.644}
+mixed s44: {'step': 1200, 'minutes': 26.5, 'valid_bits_per_word_old': 12.3996, 'valid_bits_per_word_new': 12.417}
+mixed s44: {'step': 1365, 'minutes': 30.3, 'valid_bits_per_word_old': 12.367, 'valid_bits_per_word_new': 12.3834}
+mixed s44: DONE
